@@ -1,0 +1,58 @@
+# ============================================================
+# BIM-CAD-Plugins - aturan ignore bersama untuk semua plugin
+# File hasil build dan file sementara TIDAK ikut ke GitHub.
+# Source code (.cs, .xaml, .rb), .csproj, .sln, .addin, dan
+# PackageContents.xml tetap ikut terupload.
+# ============================================================
+
+# --- Visual Studio / .NET ---
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+*.trx
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# --- NuGet ---
+*.nupkg
+*.snupkg
+packages/
+
+# --- File sementara & backup editor ---
+*.tmp
+*.temp
+*.log
+*~
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- AutoCAD ---
+*.bak
+*.sv$
+*.dwl
+*.dwl2
+*.ac$
+
+# --- Revit ---
+# File backup otomatis Revit, contoh: Proyek.0001.rvt
+*.[0-9][0-9][0-9][0-9].rvt
+*.[0-9][0-9][0-9][0-9].rfa
+*.slog
+
+# --- SketchUp ---
+*.skb
+
+# --- Rahasia: jangan pernah upload ---
+.env
+.env.*
+!.env.example
+*.pfx
+*.snk
